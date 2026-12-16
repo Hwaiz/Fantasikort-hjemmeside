@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    
+    <title>Fantasikort pedagogvejledning</title>
+    <meta name="description" content="Vejledning til pedagoger om Fri Fantasi's produkt Fantasikort">
+    <meta name="keywords" content="Fri Fantasi, Fantasikort, Fantasileg, Vejledning, Brugsanvisning, Pedagog">
+    
+    <meta property="og:title" content="Fantasikort pedagogvejledning">
+    <meta property="og:description" content="Vejledning til Pedagoger om Fri Fantasis produkt Fantasikort">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.fri-fantasi.dk/Vejledninger/Fantasikort">
+    <meta property="og:image" content="https://www.fri-fantasi.dk/assets/Fri-fantasi-hero.jpg">
+    
+    <link rel="canonical" href="https://www.fri-fantasi.dk/Vejledninger/Fantasikort">
+    <link rel="icon" type="image/x-icon" href="/favicons/Fri Fantasi Logo cirkel 256px.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --sun: #eb9b9b;
+            --sky: #74C0FC;
+            --coral: #FF6B6B;
+            --mint: #FFD43B;
+            --shadow: rgba(26,44,82,0.12);
+
+            --ligthBlue: #a1b7f0;
+            --middleBlue: #8da6e7;
+            --Darkblue: #2c4583;
+            --ligthComplement: #FFD43B;
+
+            --topBar: #a1b7f0;
+            --background: #fffff0;
+        }
+
+        @font-face {
+            font-family: "Tovari Sans";
+            src: url("/fonts/TovariSans.otf") format("opentype");
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: var(--background);
+            color: var(--Darkblue);
+            min-height: 100vh;
+        }
+
+        /* ── NAV ── */
+        nav {
+            background: var(--topBar);
+            padding: 0 2rem;
+            height: 68px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.18);
+        }
+
+        .nav-logo {
+            position: absolute;
+            left: 2rem;
+            font-family: 'Tovari Sans', sans-serif;
+            font-size: 1.9rem;
+            color: var(--Darkblue);
+            letter-spacing: 1px;
+            cursor: pointer;
+            text-decoration: none;
+            transform: translateY(5%);
+        }
+
+        .nav-logo-img {
+            left: 2rem;
+            aspect-ratio: auto;
+            width: 6rem;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .nav-btn {
+            background: none;
+            border: 2px solid transparent;
+            color: var(--Darkblue);
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            padding: 0.45rem 1.4rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.15s;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+        }
+
+        .nav-btn:hover, .nav-btn.active {
+            background: var(--middleBlue);
+            color: var(--Darkblue);
+            border-color: var(--Darkblue);
+            transform: translateY(-2px);
+        }
+
+        /* ── PAGES ── */
+        .page { display: block; animation: fadeIn 0.35s ease; }
+
+        .vejledning-inner p {
+            margin: 0;
+            line-height: 1.5;
+            font-size: 0.85rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .vejledning-inner {
+            max-width: 720px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .vejledning-inner h1 {
+            font-family: 'Fredoka One', cursive;
+            font-size: 2.2rem;
+            color: var(--Darkblue);
+            margin-bottom: 0.4rem;
+        }
+
+
+        .section-underline {
+            height: 5px;
+            border-radius: 3px;
+            background: linear-gradient(90deg, var(--ligthBlue), var(--Darkblue));
+            width: 80px;
+            margin-bottom: 2rem;
+        }
+
+        .vejledning-inner p {
+            font-size: 1.05rem;
+            color: #4a5a78;
+            line-height: 1.8;
+            margin-bottom: 1.2rem;
+        }
+
+        .vejledning-inner li {
+            font-size: 1.05rem;
+            color: #4a5a78;
+            line-height: 1.8;
+            margin-bottom: 0.2rem;
+            margin-left: 2rem;
+        }
+
+        @media (max-width: 690px) {
+
+            .nav-buttons {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 0.4rem;
+            }
+
+            .nav-logo {
+                left: 1rem
+            }
+        }
+
+        @media (max-width: 530px) {
+            .nav-buttons {
+                gap: 0.4rem;
+            }
+            
+            .nav-btn {
+                padding: 0.4rem 0.8rem;
+                font-size: 0.95rem;
+                text-decoration: none;
+            }
+        }
+
+        @media (max-width: 470px) {
+            nav {
+                align-items: right;
+                justify-content: right;
+                height: 60px;
+            }
+
+            .nav-buttons {
+                gap: 0.3rem;
+            }
+
+            .nav-btn {
+                padding: 0.5rem 0.7rem;
+                font-size: 0.9rem;
+                text-decoration: none;
+            }
+
+            .nav-logo-img {
+                width: 4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a class="nav-logo" href="/">
+            <img class="nav-logo-img" src="/assets\Fri Fantasi Logo transparent 256px.png" alt="Fri Fantasi Logo">
+        </a>
+        <div class="nav-buttons">
+            <a href="/" class="nav-btn" id="btn-home">Startside</a>
+            <a href="/om-os" class="nav-btn active" id="btn-about">Om os</a>
+            <a href="/kontakt" class="nav-btn" id="btn-contact">Kontakt</a>
+        </div>
+    </nav>
+
+    <div class="page">
+        <div class="vejledning-inner">
+            <h1>Fantasikort pædagogvejledning</h1>
+
+            <br>
+
+            <h2>Hvad er formålet med Fantasikort?</h2>
+            <p>Det vigtigste er, at Fantasikort er en fantasistarter, og ikke et kortspil, der skal spilles færdigt.</p>
+            <p>Ligesom samtalekort kan sætte gang i en samtale, er formålet med Fantasikort at sætte gang i en fantasileg.</p>
+
+            <br>
+            
+            <h2>Sådan sætter du en fantasileg i gang</h2>
+            <p>Saml 2–6 børn, og forklar dem reglerne:</p>
+            <ul>
+                <li>Hvert barn trækker ét grønt og ét blåt kort.</li>
+                <li>Hele gruppen trækker sammen ét rødt og ét gult kort.</li>
+                <li>Kortene danner grundlag for, hvem børnene er, hvad de har, hvor de er, og hvad der er sket.</li>
+            </ul>
+            <p>Lad børnene trække kortene og fortælle hinanden, hvad der står på dem. Kortene er ikke hemmelige.</p>
+            <p>Lad derefter børnene lege frit.</p>
+            <p>Ofte går børnene selv i gang med en fantasileg. Nogle børn kan dog have brug for lidt hjælp til at finde på en leg og komme i gang.</p>
+
+            <br>
+            
+            <h2>Tips til at få alle børn i gang</h2>
+            <p>Fantasi og leg udvikles med øvelse. Børn leger forskelligt, og nogle har brug for støtte til at starte en fantasifuld leg.</p>
+            <p>Du kan for eksempel hjælpe ved at:</p>
+            <ul>
+                <li>Lade børnene lege fysisk i skolegården. De kan for eksempel løbe rundt og forestille sig, at en dinosaur er efter dem, i stedet for at sidde stille og fortælle om det.</li>
+                <li>Finde et sted, der minder om det sted, børnene har trukket kort om. Det kan gøre det lettere at leve sig ind i legen. Har de for eksempel trukket 'Ørken', kan de lege i en sandkasse. Har de trukket 'Spøgelseshus', kan de måske bruge et legehus.</li>
+                <li>Hjælpe legen videre med nye idéer eller et uventet plot-twist. Måske begynder alle planterne pludselig at tale, eller en portal til den afrikanske savanne åbner sig, og løverne kommer nærmere.</li>
+            </ul>
+
+            <br>
+            
+            <h2>Lad børnene lege selv</h2>
+            <p>Når børnene kender reglerne og selv har lyst til at lege, kan de hente Fantasikortene på hylden. Du behøver ikke altid at være til stede som pædagog.</p>
+            <p>Giv børnene plads til selv at udvikle legen. Du kan træde til, hvis de beder om hjælp eller har brug for et lille skub til at komme videre.</p>
+
+            <br>
+
+        </div>
+    </div>
+</body>
+</html>
